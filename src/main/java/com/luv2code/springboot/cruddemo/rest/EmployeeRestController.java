@@ -51,9 +51,10 @@ public class EmployeeRestController {
         // also just in case they pass an id in JSON ... set id to 0
         // this is to force a save of new item ... instead of update
 
-        theEmployee.setId(0);
-
+        //theEmployee.setId(0); esto funciona con mysql no postgresql
+        System.out.println("este es el employee body "+ theEmployee);
         Employee dbEmployee = employeeService.save(theEmployee);
+        System.out.println("este es el devuelto por la bd  " + dbEmployee);
 
         return dbEmployee;
     }
