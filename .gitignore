@@ -1,0 +1,29 @@
+# Maven
+/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Spring config (si tiene secretos)
+#application.yml
+#application.properties
